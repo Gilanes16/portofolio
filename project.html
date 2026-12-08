@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details | Gilanes Guterres Soares</title>
+  
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/project-details.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar para o conteúdo principal</a>
+
+  <!-- HEADER SAMA PERSIS DENGAN INDEX -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="index.html" aria-label="Gilanes Guterres Soares — início">
+        <!-- GGS<span>.</span> -->
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="index.html#home" data-i18n="nav.home">Home</a></li>
+        <li><a class="nav-link" href="index.html#about" data-i18n="nav.about">About</a></li>
+        <li><a class="nav-link" href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a class="nav-link" href="index.html#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a class="nav-link" href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a class="nav-link" href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <!-- Tombol Bahasa Diaktifkan -->
+      <div class="lang-switcher" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="tet" aria-pressed="false">TET</button>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- KONTEN UTAMA YANG BERUBAH -->
+  <main id="main" class="section section-alt" style="min-height: 80vh; padding-top: 100px;">
+    <div class="container">
+      
+      <!-- Tempat Render Konten -->
+      <div id="project-content">
+        <p style="text-align: center;">A carregar detalhes do projeto...</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER SAMA PERSIS DENGAN INDEX -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="current-year">2026</span> Gilanes Guterres Soares.
+        <span data-i18n="footer.rights">Todos os direitos reservados.</span>
+      </p>
+      <button class="back-to-top" type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" data-i18n="footer.top">↑ Topo</button>
+    </div>
+  </footer>
+
+  <!-- Panggil Script Khusus Halaman Detail -->
+  <script src="js/project-details.js"></script>
+</body>
+</html>

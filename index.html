@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gilanes Guterres Soares | Web Developer & Computer Science Graduate</title>
+  <meta name="description" content="Portefólio profissional de Gilanes Guterres Soares, Web Developer e licenciado em Ciência da Computação. Projetos em desenvolvimento web, bases de dados, Python, Linux e suporte técnico.">
+  <meta name="author" content="Gilanes Guterres Soares">
+  <meta name="theme-color" content="#0b1f3a">
+
+  <!-- FAVICON (Tambahkan file favicon.png di folder assets/images/) -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <meta property="og:title" content="Gilanes Guterres Soares | Web Developer">
+  <meta property="og:description" content="Portefólio profissional com projetos, experiência, competências técnicas, formação e certificações.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar para o conteúdo principal</a>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="#home" aria-label="Gilanes Guterres Soares — início">
+        <!-- GGS<span>.</span> -->
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link active" href="#home" data-i18n="nav.home">Home</a></li>
+        <li><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+        <li><a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a class="nav-link" href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a class="nav-link" href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a class="nav-link" href="#certifications" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="lang-switcher" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="tet" aria-pressed="false">TET</button>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- A. HOME / HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Portefólio Profissional</p>
+          <h1 data-i18n="hero.name">Gilanes Guterres Soares</h1>
+          <p class="hero-title" data-i18n="hero.role">Web Developer | Computer Science Graduate</p>
+          <p class="hero-text" data-i18n="hero.intro">
+            Profissional de Tecnologia da Informação com formação em Ciência da Computação e experiência
+            em desenvolvimento de aplicações web, gestão de bases de dados, suporte técnico e formação
+            em desenvolvimento de websites. Interesse em desenvolvimento de software, web, administração
+            de sistemas e tecnologias da informação.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/documents/CV-Gilanes-Soares.pdf" download data-i18n="hero.downloadCv">
+              Download CV
+            </a>
+            <a class="btn btn-outline" href="#projects" data-i18n="hero.viewProjects">View My Projects</a>
+          </div>
+
+          <div class="social-links" aria-label="Contacto e redes">
+            <a class="social-link" href="mailto:soaresnycson18@gmail.com" data-i18n="hero.email">Email</a>
+            <span class="social-link is-placeholder" title="GitHub — adicionar URL no HTML" data-i18n="hero.github">GitHub</span>
+            <span class="social-link is-placeholder" title="LinkedIn — adicionar URL no HTML" data-i18n="hero.linkedin">LinkedIn</span>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="profile-frame">
+            <div class="profile-fallback" aria-hidden="true">GGS</div>
+            <img
+              src="assets/images/profile.png"
+              alt="Fotografia profissional de Gilanes Guterres Soares"
+              data-i18n-alt="hero.photoAlt"
+              width="420"
+              height="420"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="about.kicker">Perfil</p>
+          <h2 data-i18n="about.title">About Me</h2>
+          <p data-i18n="about.subtitle">Resumo profissional, formação e experiência na área de Tecnologia da Informação.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p data-i18n="about.p1">
+              Sou Gilanes Guterres Soares, licenciado em Ciência da Computação pelo Dili Institute of
+              Technology (DIT). Tenho experiência prática em desenvolvimento de aplicações web, gestão
+              de bases de dados, suporte técnico e formação em desenvolvimento de websites.
+            </p>
+            <p data-i18n="about.p2">
+              O meu percurso inclui desenvolvimento web com HTML5, CSS3, JavaScript, PHP, CodeIgniter 4
+              e Laravel, programação em Python com Flask e Django, gestão de bases de dados MySQL/SQL,
+              administração Linux, controlo de versões com Git e GitHub, fundamentos de cibersegurança
+              e redes, além de suporte técnico e manutenção de equipamentos informáticos.
+            </p>
+            <p data-i18n="about.p3">
+              Procuro oportunidades nas áreas de Desenvolvimento de Software, Desenvolvimento Web,
+              Administração de Sistemas e Tecnologias da Informação.
+            </p>
+          </div>
+
+          <aside class="quick-info card reveal" aria-label="Informação rápida">
+            <h3 data-i18n="about.quick">Informação rápida</h3>
+            <dl>
+              <div>
+                <dt data-i18n="about.location">Localização</dt>
+                <dd>Manleuana, Díli, Timor-Leste</dd>
+              </div>
+              <div>
+                <dt data-i18n="about.emailLabel">Email</dt>
+                <dd><a href="mailto:soaresnycson18@gmail.com">soaresnycson18@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt data-i18n="about.phone">Telefone</dt>
+                <dd>
+                  <a href="tel:+67074569511">+670 7456 9511</a><br>
+                  <a href="tel:+67073231195">+670 7323 1195</a>
+                </dd>
+              </div>
+              <div>
+                <dt data-i18n="about.educationLabel">Formação</dt>
+                <dd data-i18n="about.degree">Licenciatura em Ciência da Computação</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. TECHNICAL SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="skills.kicker">Competências</p>
+          <h2 data-i18n="skills.title">Technical Skills</h2>
+          <p data-i18n="skills.subtitle">Competências técnicas organizadas por categoria.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.web">Web Development</h3>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>CodeIgniter 4</li>
+              <li>Laravel</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.python">Python Development</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>Django</li>
+              <li>Fundamentos de Machine Learning</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.db">Database Management</h3>
+            <ul class="tag-list">
+              <li>MySQL</li>
+              <li>SQL</li>
+              <li>Modelação de bases de dados</li>
+              <li>Integração de bases de dados</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.linux">Linux Administration</h3>
+            <ul class="tag-list">
+              <li>Instalação</li>
+              <li>Configuração</li>
+              <li>Comandos Linux</li>
+              <li>Gestão de ficheiros</li>
+              <li>Utilizadores e permissões</li>
+              <li>Redes básicas</li>
+              <li>Acesso remoto</li>
+              <li>Cron Jobs</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.cyber">Cybersecurity &amp; Networking</h3>
+            <ul class="tag-list">
+              <li>Fundamentos de cibersegurança</li>
+              <li>Cyber CTF</li>
+              <li>Redes informáticas</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.version">Version Control</h3>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Controlo de versões</li>
+              <li>Repositórios</li>
+              <li>Branches</li>
+              <li>Colaboração</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.support">IT Support</h3>
+            <ul class="tag-list">
+              <li>Instalação de software</li>
+              <li>Manutenção de computadores</li>
+              <li>Impressoras</li>
+              <li>Periféricos</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 data-i18n="skills.office">Office Tools</h3>
+            <ul class="tag-list">
+              <li>Microsoft Word</li>
+              <li>Microsoft Excel</li>
+              <li>Microsoft PowerPoint</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. PROFESSIONAL EXPERIENCE -->
+    <section id="experience" class="section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="section-kicker" data-i18n="experience.kicker">Percurso</p>
+      <h2 data-i18n="experience.title">Professional Experience</h2>
+      <p data-i18n="experience.subtitle">Experiência profissional e atividades formativas/técnicas.</p>
+    </div>
+
+    <div class="timeline">
+      
+      <!-- NEW EXPERIENCE: Co-Facilitator UNDP YEES -->
+      <article class="timeline-item reveal">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content card">
+          <p class="timeline-period" data-i18n="experience.job5Period">1 Semana</p>
+          <h3 data-i18n="experience.job5Title">Co-Facilitator, Digital Literacy and Skills Programme</h3>
+          <p class="company-name"><strong>UNDP YEES</strong></p>
+          <p data-i18n="experience.job5Desc">Apoio na facilitação de formação em competências digitais.</p>
+        </div>
+      </article>
+
+      <!-- EXPERIENCE 1 -->
+      <article class="timeline-item reveal">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content card">
+          <p class="timeline-period">2024–2026</p>
+          <h3 data-i18n="experience.job1Title">Junior Web Developer</h3>
+          <p class="company-name"><strong>Dili Institute of Technology (DIT)</strong></p>
+          <p data-i18n="experience.job1Desc">Atuação em desenvolvimento web no período indicado.</p>
+        </div>
+      </article>
+
+      <!-- EXPERIENCE 2 -->
+      <article class="timeline-item reveal">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content card">
+          <p class="timeline-period">2022–2024</p>
+          <h3 data-i18n="experience.job2Title">Técnico de Som e Palco — J5 Pro Sound</h3>
+          <p data-i18n="experience.job2Desc">Atuação como técnico de som e palco.</p>
+        </div>
+      </article>
+
+      <!-- EXPERIENCE 3 -->
+      <article class="timeline-item reveal">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content card">
+          <p class="timeline-period" data-i18n="experience.job3Period">Formação · 1 Semana</p>
+          <h3 data-i18n="experience.job3Title">Formação em desenvolvimento de websites</h3>
+          <p data-i18n="experience.job3Desc">
+            Formação em desenvolvimento de websites para técnicos de informática do Gabinete do
+            Presidente do Conselho de Ministros (PCM).
+          </p>
+        </div>
+      </article>
+
+      <!-- EXPERIENCE 4 -->
+      <article class="timeline-item reveal">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content card">
+          <p class="timeline-period" data-i18n="experience.job4Period">Suporte técnico</p>
+          <h3 data-i18n="experience.job4Title">Apoio técnico e manutenção</h3>
+          <p class="company-name"><strong>Dili Institute of Technology (DIT)</strong></p>
+          <p data-i18n="experience.job4Desc">Apoio técnico e manutenção de equipamentos informáticos.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <!-- E. FEATURED PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="projects.kicker">Trabalho</p>
+          <h2 data-i18n="projects.title">Featured Projects</h2>
+          <p data-i18n="projects.subtitle">Projetos reais desenvolvidos. Os botões Live Demo abrem os websites oficiais numa nova aba.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- Projeto 1 -->
+          <article class="project-card card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/alumni/1.png" alt="Screenshot do website DIT Alumni" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>DIT Alumni Website</h3>
+              <p data-i18n="projects.p1Desc">Website desenvolvido para facilitar a gestão e o acompanhamento dos antigos estudantes do Dili Institute of Technology (DIT).</p>
+              <ul class="tag-list">
+               <li>CodeIgniter 4</li> <li>PHP</li><li>MySQL</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              </ul>
+            <div class="project-actions">
+            <a class="btn btn-primary btn-sm" href="https://alumni.dit.edu.tl/" target="_blank" rel="noopener noreferrer" data-i18n="projects.liveDemo">Live Demo</a>
+            <a class="btn btn-outline btn-sm" href="project.html?id=alumni"  data-i18n="projects.viewDetails">View Details</a>
+          </div>
+            </div>
+          </article>
+          <!-- Projeto 2 -->
+          <article class="project-card card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/incanto.png" alt="Screenshot do sistema Incanto" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Incanto International Institute e-Certificate Validation System</h3>
+              <p data-i18n="projects.p2Desc">Plataforma desenvolvida para facilitar a gestão e a validação online de certificados do Incanto International Institute.</p>
+              <ul class="tag-list">
+               <li>CodeIgniter 4</li> <li>PHP</li><li>MySQL</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="https://my.incantotl.com/" target="_blank" rel="noopener noreferrer" data-i18n="projects.liveDemo">Live Demo</a>
+              <a class="btn btn-outline btn-sm" href="project.html?id=incanto"  data-i18n="projects.viewDetails">View Details</a>
+            </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/dimas.png" alt="Screenshot do sistema DIMAS" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>DIT Student Extracurricular Activities &amp; Orientation Certificate Management System (DIMAS)</h3>
+              <p data-i18n="projects.p3Desc">Sistema web desenvolvido para facilitar a gestão de dados das atividades extracurriculares e dos certificados de orientação dos estudantes do Dili Institute of Technology (DIT).</p>
+             <ul class="tag-list">
+               <li>CodeIgniter 4</li> <li>PHP</li><li>MySQL</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              </ul>
+             <div class="project-actions">
+  <a class="btn btn-primary btn-sm" href="https://dimas.dit.edu.tl/" target="_blank" rel="noopener noreferrer" data-i18n="projects.liveDemo">Live Demo</a>
+  <a class="btn btn-outline btn-sm" href="project.html?id=dimas"  data-i18n="projects.viewDetails">View Details</a>
+</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. EDUCATION -->
+    <section id="education" class="section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="section-kicker" data-i18n="education.kicker">Formação</p>
+      <h2 data-i18n="education.title">Education</h2>
+      <p data-i18n="education.subtitle">Formação académica.</p>
+    </div>
+
+    <div class="education-grid">
+      
+      <!-- Diploma Licenciatura -->
+      <article class="card reveal">
+        <p class="timeline-period">2023–2026</p>
+        <h3 data-i18n="education.degree">Licenciatura em Ciência da Computação</h3>
+        <p>Dili Institute of Technology (DIT)</p>
+        <!-- Tombol Diploma -->
+        <button class="btn btn-outline btn-sm view-cert-btn" style="margin-top: 15px;" 
+                data-pdf="assets/diploma/diploma_superior.pdf" 
+                data-i18n="education.viewDiploma">
+          View Diploma
+        </button>
+      </article>
+
+      <!-- Ijazah SMA -->
+      <article class="card reveal">
+        <p class="timeline-period">2019–2021</p>
+        <h3 data-i18n="education.secondary">Ensino Secundário</h3>
+        <p>CAFE Baucau</p>
+        <!-- Tombol Diploma -->
+        <button class="btn btn-outline btn-sm view-cert-btn" style="margin-top: 15px;" 
+                data-pdf="assets/diploma/diploma_sekundariu.pdf" 
+                data-i18n="education.viewDiploma">
+          View Diploma
+        </button>
+      </article>
+
+      <!-- Ijazah SMP -->
+      <article class="card reveal">
+        <p class="timeline-period">2015–2017</p>
+        <h3 data-i18n="education.basic">Ensino Básico</h3>
+        <p>Escola Básica n.º 1 Tirilolo</p>
+        <!-- Tombol Diploma -->
+        <button class="btn btn-outline btn-sm view-cert-btn" style="margin-top: 15px;" 
+                data-pdf="assets/diploma/diploma_baziku.pdf" 
+                data-i18n="education.viewDiploma">
+          View Diploma
+        </button>
+      </article>
+
+      <!-- Ijazah SD -->
+      <article class="card reveal">
+        <p class="timeline-period">2009–2014</p>
+        <h3 data-i18n="education.primary">Ensino Primário</h3>
+        <p>EBC Primária São Domingos Sávio</p>
+        <!-- Tombol Diploma -->
+        <button class="btn btn-outline btn-sm view-cert-btn" style="margin-top: 15px;" 
+                data-pdf="assets/diploma/diploma-saodomingos.pdf" 
+                data-i18n="education.viewDiploma">
+          View Diploma
+        </button>
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+    <!-- G. CERTIFICATIONS & PROFESSIONAL TRAINING -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="certifications.kicker">Formação complementar</p>
+          <h2 data-i18n="certifications.title">Certifications &amp; Professional Training</h2>
+          <p data-i18n="certifications.subtitle">Cursos e certificados. Quando não existe ficheiro/link público, o botão de certificado não é apresentado.</p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Sertifikat 1 -->
+          <article class="card cert-card reveal">
+            <h3>Smart Coding Course — Laravel &amp; Python Machine Learning in Action</h3>
+            <p data-i18n="certifications.notInformed">Instituição não indicada no CV.</p>
+         <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/Dinamika.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Sertifikat 2 (CONTOH ADA PDF) -->
+          <article class="card cert-card reveal">
+            <h3>ICT Talent Hunt — Cyber CTF, Software Development e Network Challenge</h3>
+            <p data-i18n="certifications.notInformed">Instituição não indicada no CV.</p>
+            <!-- Ganti "ict-talent.pdf" dengan nama file PDF Anda di folder assets/certificates/ -->
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/TIC_ict_talent.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Sertifikat 3 (CONTOH ADA PDF) -->
+          <article class="card cert-card reveal">
+            <h3>Belajar Linux dari Nol</h3>
+            <p>ID-Networkers</p>
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/linux.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <h3>Belajar Cyber Security dari Nol</h3>
+            <p>ID-Networkers</p>
+             <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/Lms_Cyber_Security.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <h3>Basic Networking</h3>
+            <p>ID-Networkers</p>
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/lms_jaringan_dasar.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <h3>AI Applications in Academics and Research</h3>
+            <p data-i18n="certifications.notInformed">Instituição não indicada no CV.</p>
+           <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/ai_japture.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+          <article class="card cert-card reveal">
+            <h3>Planeamento e Monitorização</h3>
+            <p>CFKK</p>
+           <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/planeamento_CFCK.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+          <article class="card cert-card reveal">
+            <h3>Introduction to Cybersecurity Awareness</h3>
+            <p>HP LIFE</p>
+         <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/Cybersecurity_Awareness_HP.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+          <article class="card cert-card reveal">
+            <h3>Effective Presentations</h3>
+            <p>HP LIFE</p>
+    <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/Effective_Presentations_HP.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <h3>Seminário de Cibersegurança e Blockchain</h3>
+            <p>DIT</p>
+           <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/seminar_cyber_DIT.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <h3>Curso Básico de Língua Portuguesa</h3>
+            <p>CFKK</p>
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/portugues_baziku.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <h3>Curso de Inglês</h3>
+            <p>DIT</p>
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/DIT_English.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+          <article class="card cert-card reveal">
+            <h3>Basics of Machine Learning
+              Algorithms</h3>
+            <p>Uniathena</p>
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/uniathena_machine_learning_algoritma.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+          <article class="card cert-card reveal">
+            <h3>Dasar - Dasar Python</h3>
+            <p>BISA.AI</p>
+            <button class="btn btn-outline btn-sm view-cert-btn" 
+                    data-pdf="assets/certificates/bisa_ai_python_basic.pdf" 
+                    data-i18n="certifications.viewCert">
+              View Certificate
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- H. LANGUAGES + I. PERSONAL SKILLS -->
+    <section id="languages" class="section">
+      <div class="container two-column">
+        <div class="reveal">
+          <div class="section-heading left">
+            <p class="section-kicker" data-i18n="languages.kicker">Idiomas</p>
+            <h2 data-i18n="languages.title">Languages</h2>
+          </div>
+          <ul class="check-list">
+            <li>Tétum</li>
+            <li>Português</li>
+            <li>Inglês</li>
+            <li>Indonésio</li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <div class="section-heading left">
+            <p class="section-kicker" data-i18n="personal.kicker">Soft skills</p>
+            <h2 data-i18n="personal.title">Personal Skills</h2>
+          </div>
+          <ul class="check-list">
+            <li data-i18n="personal.responsibility">Responsabilidade e organização</li>
+            <li data-i18n="personal.team">Trabalho em equipa</li>
+            <li data-i18n="personal.problem">Capacidade de resolução de problemas</li>
+            <li data-i18n="personal.communication">Comunicação e formação técnica</li>
+            <li data-i18n="personal.pressure">Capacidade de trabalhar sob pressão</li>
+            <li data-i18n="personal.confidentiality">Confidencialidade e proteção de dados</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- J. CONTACT ME -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="contact.kicker">Contacto</p>
+          <h2 data-i18n="contact.title">Contact Me</h2>
+          <p data-i18n="contact.subtitle">Para oportunidades profissionais, projetos ou informações adicionais.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <article class="card contact-card">
+              <h3 data-i18n="contact.location">Localização</h3>
+              <p data-i18n="contact.address">Manleuana, Díli, Timor-Leste</p>
+            </article>
+
+            <article class="card contact-card">
+              <h3 data-i18n="contact.emailLabel">Email</h3>
+              <p><a href="mailto:soaresnycson18@gmail.com">soaresnycson18@gmail.com</a></p>
+            </article>
+
+            <article class="card contact-card">
+              <h3 data-i18n="contact.phone">Telefone</h3>
+              <p>
+                <a href="tel:+67074569511">+670 7456 9511</a><br>
+                <a href="tel:+67073231195">+670 7323 1195</a>
+              </p>
+            </article>
+
+            <article class="card contact-card">
+              <h3 data-i18n="contact.social">Redes</h3>
+              <p>
+                <span class="social-link is-placeholder" title="GitHub — adicionar URL no HTML" data-i18n="hero.github">GitHub</span>
+                <span class="social-link is-placeholder" title="LinkedIn — adicionar URL no HTML" data-i18n="hero.linkedin">LinkedIn</span>
+              </p>
+              <p class="muted small" data-i18n="contact.socialNote">Os URLs de GitHub e LinkedIn não foram fornecidos no CV.</p>
+            </article>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" data-i18n="form.name">Nome</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" data-i18n="form.email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" data-i18n="form.subject">Assunto</label>
+              <input type="text" id="subject" name="subject" required aria-describedby="subject-error">
+              <span class="field-error" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" data-i18n="form.message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button class="btn btn-primary" type="submit" data-i18n="form.submit">Enviar mensagem</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="muted small" data-i18n="form.note">
+              Este formulário é apenas front-end. Para enviar mensagens é necessário integrar um backend
+              ou um serviço de formulários.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="current-year">2026</span> Gilanes Guterres Soares.
+        <span data-i18n="footer.rights">Todos os direitos reservados.</span>
+      </p>
+      <button class="back-to-top" type="button" id="back-to-top" aria-label="Voltar ao topo" data-i18n="footer.top">↑ Topo</button>
+    </div>
+  </footer>
+
+  <!-- MODAL PROJECT DETAILS -->
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" aria-label="Fechar detalhes" data-close-modal>&times;</button>
+      <h2 id="modal-title"></h2>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- MODAL SERTIFIKAT PDF BARU -->
+  <div class="modal" id="cert-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="modal-backdrop" data-close-cert-modal></div>
+    <div class="modal-panel cert-modal-panel" role="document">
+      <button class="modal-close" type="button" aria-label="Fechar" data-close-cert-modal>&times;</button>
+      <h2 id="cert-modal-title" data-i18n="certifications.modalTitle">Certificate</h2>
+      <!-- Iframe untuk PDF -->
+      <iframe id="cert-iframe" src="" title="PDF Viewer"></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
